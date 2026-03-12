@@ -68,8 +68,86 @@ export const initialUsers = [
 ];
 
 export const initialCourses = [
-  { id: 'c1', name: 'Data Structures & Algorithms', code: 'CS301', department: 'Computer Science', facultyId: 'faculty1', facultyName: 'Prof. Rajesh Sharma', year: 'Second Year', credits: 4, schedule: 'Mon, Tue 9:00 AM', room: 'L-101', enrolled: 60, maxStudents: 60, description: 'Learn fundamental data structures and algorithmic complexity analysis.' },
-  { id: 'c2', name: 'Database Management Systems', code: 'CS302', department: 'Computer Science', facultyId: 'faculty1', facultyName: 'Prof. Rajesh Sharma', year: 'Second Year', credits: 3, schedule: 'Mon 10:00 AM, Wed 11:00 AM', room: 'L-101', enrolled: 58, maxStudents: 60, description: 'Relational databases, SQL, and normalization techniques.' },
+  { 
+    id: 'c1', 
+    name: 'Data Structures & Algorithms', 
+    code: 'CS301', 
+    department: 'Computer Science', 
+    facultyId: 'faculty1', 
+    facultyName: 'Prof. Rajesh Sharma', 
+    year: 'Second Year', 
+    credits: 4, 
+    schedule: 'Mon, Tue 9:00 AM', 
+    room: 'L-101', 
+    enrolled: 60, 
+    maxStudents: 60, 
+    description: 'Learn fundamental data structures and algorithmic complexity analysis.',
+    curriculum: [
+      {
+        id: 'ch1',
+        title: 'Module 1: Basic Data Structures',
+        pdf: 'Module1_Full_Notes.pdf',
+        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        lessons: [
+          { id: 'l1', title: 'Array Representations and Sparse Matrices', duration: '25:00', pdf: 'Arrays_Sparse_Matrices.pdf', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
+          { id: 'l2', title: 'Linked List Operations & Applications', duration: '35:00', pdf: 'Linked_Lists_Notes.pdf' },
+          { id: 'l3', title: 'Circular and Doubly Linked Lists', duration: '30:00' }
+        ],
+        questionBank: [
+          'Difference between Array and Linked List?',
+          'How to detect a loop in a Linked List?',
+          'Advantages of Doubly Linked List.'
+        ]
+      },
+      {
+        id: 'ch2',
+        title: 'Module 2: Stacks and Queues',
+        pdf: 'Module2_Full_Notes.pdf',
+        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        lessons: [
+          { id: 'l4', title: 'Stack Implementation using Arrays', duration: '20:00', pdf: 'Stack_Arrays.pdf' },
+          { id: 'l5', title: 'Expression Evaluation using Stacks', duration: '40:00', pdf: 'Expression_Stacks.pdf' },
+          { id: 'l6', title: 'Queue Variations: Circular & Priority', duration: '30:00', pdf: 'Queue_Variations.pdf' }
+        ],
+        questionBank: [
+          'What is LIFO property?',
+          'Applications of Priority Queues.',
+          'Infix to Postfix conversion steps.'
+        ]
+      }
+    ]
+  },
+  { 
+    id: 'c2', 
+    name: 'Database Management Systems', 
+    code: 'CS302', 
+    department: 'Computer Science', 
+    facultyId: 'faculty1', 
+    facultyName: 'Prof. Rajesh Sharma', 
+    year: 'Second Year', 
+    credits: 3, 
+    schedule: 'Mon 10:00 AM, Wed 11:00 AM', 
+    room: 'L-101', 
+    enrolled: 58, 
+    maxStudents: 60, 
+    description: 'Relational databases, SQL, and normalization techniques.',
+    curriculum: [
+      {
+        id: 'ch3',
+        title: 'Module 1: Database Architecture',
+        pdf: 'DBMS_Architecture_Main.pdf',
+        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        lessons: [
+          { id: 'l7', title: '3-Schema Architecture & Data Independence', duration: '15:00', pdf: 'Three_Schema_Arch.pdf' },
+          { id: 'l8', title: 'ER Modeling and Constraints', duration: '45:00', pdf: 'ER_Modeling.pdf' }
+        ],
+        questionBank: [
+          'What is Data Independence?',
+          'Explain Weak Entity set with example.'
+        ]
+      }
+    ]
+  },
   { id: 'c3', name: 'Computer Networks', code: 'CS303', department: 'Computer Science', facultyId: 'faculty1', facultyName: 'Dr. Amit Verma', year: 'Third Year', credits: 4, schedule: 'Tue, Thu 11:00 AM', room: 'L-202', enrolled: 55, maxStudents: 60, description: 'OSI layers, protocols, and network security basics.' },
   { id: 'c4', name: 'Operating Systems', code: 'CS304', department: 'Computer Science', facultyId: 'faculty1', facultyName: 'Prof. Sneha Patil', year: 'Second Year', credits: 4, schedule: 'Wed, Fri 9:00 AM', room: 'L-102', enrolled: 59, maxStudents: 60, description: 'Process management, memory allocation, and file systems.' },
   { id: 'c5', name: 'Discrete Mathematics', code: 'CS101', department: 'Computer Science', facultyId: 'faculty1', facultyName: 'Dr. M. K. Jain', year: 'First Year', credits: 3, schedule: 'Mon, Wed 2:00 PM', room: 'L-001', enrolled: 120, maxStudents: 120, description: 'Logic, set theory, and graph theory foundations.' },

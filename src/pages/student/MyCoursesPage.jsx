@@ -2,9 +2,11 @@ import Layout from '../../components/common/Layout';
 import { useAuth } from '../../context/AuthContext';
 import { getItem, KEYS } from '../../utils/storage';
 import { Users, Clock, MapPin, BookOpen, Award } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 const MyCoursesPage = () => {
   const { user } = useAuth();
+  const navigate = useNavigate();
   const courses = getItem(KEYS.COURSES).filter(c => 
     c.department === user?.department && 
     c.year === user?.year
@@ -21,7 +23,14 @@ const MyCoursesPage = () => {
           {courses.map((course, idx) => {
             const progress = course.maxStudents ? (course.enrolled / course.maxStudents) * 100 : 0;
             return (
-              <div key={course.id} className="card animate-fade-in-up" style={{ animationDelay: `${idx * 100}ms`, animationFillMode: 'both' }}>
+              <div 
+                key={course.id} 
+                className="card animate-fade-in-up" 
+                onClick={() => navigate(`/student/courses/${course.id}`)}
+                style={{ cursor: 'pointer', animationDelay: `${idx * 100}ms`, animationFillMode: 'both' }}
+                onMouseEnter={(e) => { e.currentTarget.style.transform = 'translateY(-5px)' }}
+                onMouseLeave={(e) => { e.currentTarget.style.transform = 'translateY(0)' }}
+              >
                 <div style={{
                   height: '6px',
                   background: `linear-gradient(90deg, var(--primary), var(--gold))`,

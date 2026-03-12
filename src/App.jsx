@@ -45,6 +45,7 @@ import CommandCenter from './pages/admin/CommandCenter';
 import FacultyManagement from './pages/admin/FacultyManagement';
 import InfrastructureExams from './pages/admin/InfrastructureExams';
 import RevenueIntelligence from './pages/admin/RevenueIntelligence';
+import CourseDetail from './pages/student/CourseDetail';
 
 const ProtectedRoute = ({ children, allowedRoles }) => {
   const { user } = useAuth();
@@ -121,6 +122,7 @@ const AppRoutes = () => {
       {/* Student Routes */}
       <Route path="/student" element={<ProtectedRoute allowedRoles={['student']}><StudentDashboard /></ProtectedRoute>} />
       <Route path="/student/courses" element={<ProtectedRoute allowedRoles={['student']}><StudentCourses /></ProtectedRoute>} />
+      <Route path="/student/courses/:id" element={<ProtectedRoute allowedRoles={['student']}><CourseDetail /></ProtectedRoute>} />
       <Route path="/student/assignments" element={<ProtectedRoute allowedRoles={['student']}><AssignmentsPage /></ProtectedRoute>} />
       <Route path="/student/attendance" element={<ProtectedRoute allowedRoles={['student']}><StudentAttendance /></ProtectedRoute>} />
       <Route path="/student/results" element={<ProtectedRoute allowedRoles={['student']}><ResultsPage /></ProtectedRoute>} />

@@ -28,6 +28,12 @@ const KEYS = {
 
 // Initialize storage with dummy data on first load
 export const initStorage = (data) => {
+  // Temporary migration for domain change
+  const cachedUsers = localStorage.getItem(KEYS.USERS);
+  if (cachedUsers && !cachedUsers.includes('@clg.edu.in')) {
+    localStorage.clear();
+  }
+
   Object.entries(data).forEach(([key, value]) => {
     if (!localStorage.getItem(key)) {
       localStorage.setItem(key, JSON.stringify(value));

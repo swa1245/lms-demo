@@ -68,26 +68,26 @@ export const initialUsers = [
 ];
 
 export const initialCourses = [
-  { 
-    id: 'c1', 
-    name: 'Data Structures & Algorithms', 
-    code: 'CS301', 
-    department: 'Computer Science', 
-    facultyId: 'faculty1', 
-    facultyName: 'Prof. Rajesh Sharma', 
-    year: 'Second Year', 
-    credits: 4, 
-    schedule: 'Mon, Tue 9:00 AM', 
-    room: 'L-101', 
-    enrolled: 60, 
-    maxStudents: 60, 
+  {
+    id: 'c1',
+    name: 'Data Structures & Algorithms',
+    code: 'CS301',
+    department: 'Computer Science',
+    facultyId: 'faculty1',
+    facultyName: 'Prof. Rajesh Sharma',
+    year: 'Second Year',
+    credits: 4,
+    schedule: 'Mon, Tue 9:00 AM',
+    room: 'L-101',
+    enrolled: 60,
+    maxStudents: 60,
     description: 'Learn fundamental data structures and algorithmic complexity analysis.',
     curriculum: [
       {
         id: 'ch1',
         title: 'Module 1: Basic Data Structures',
         pdf: 'Module1_Full_Notes.pdf',
-        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        videoUrl: 'https://youtu.be/j5hWoyjrl14?si=Dfst6KpehIdP9i5a',
         lessons: [
           { id: 'l1', title: 'Array Representations and Sparse Matrices', duration: '25:00', pdf: 'Arrays_Sparse_Matrices.pdf', videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ' },
           { id: 'l2', title: 'Linked List Operations & Applications', duration: '35:00', pdf: 'Linked_Lists_Notes.pdf' },
@@ -103,7 +103,7 @@ export const initialCourses = [
         id: 'ch2',
         title: 'Module 2: Stacks and Queues',
         pdf: 'Module2_Full_Notes.pdf',
-        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        videoUrl: 'https://youtu.be/j5hWoyjrl14?si=Dfst6KpehIdP9i5a',
         lessons: [
           { id: 'l4', title: 'Stack Implementation using Arrays', duration: '20:00', pdf: 'Stack_Arrays.pdf' },
           { id: 'l5', title: 'Expression Evaluation using Stacks', duration: '40:00', pdf: 'Expression_Stacks.pdf' },
@@ -117,26 +117,26 @@ export const initialCourses = [
       }
     ]
   },
-  { 
-    id: 'c2', 
-    name: 'Database Management Systems', 
-    code: 'CS302', 
-    department: 'Computer Science', 
-    facultyId: 'faculty1', 
-    facultyName: 'Prof. Rajesh Sharma', 
-    year: 'Second Year', 
-    credits: 3, 
-    schedule: 'Mon 10:00 AM, Wed 11:00 AM', 
-    room: 'L-101', 
-    enrolled: 58, 
-    maxStudents: 60, 
+  {
+    id: 'c2',
+    name: 'Database Management Systems',
+    code: 'CS302',
+    department: 'Computer Science',
+    facultyId: 'faculty1',
+    facultyName: 'Prof. Rajesh Sharma',
+    year: 'Second Year',
+    credits: 3,
+    schedule: 'Mon 10:00 AM, Wed 11:00 AM',
+    room: 'L-101',
+    enrolled: 58,
+    maxStudents: 60,
     description: 'Relational databases, SQL, and normalization techniques.',
     curriculum: [
       {
         id: 'ch3',
         title: 'Module 1: Database Architecture',
         pdf: 'DBMS_Architecture_Main.pdf',
-        videoUrl: 'https://www.youtube.com/embed/dQw4w9WgXcQ',
+        videoUrl: 'https://youtu.be/j5hWoyjrl14?si=Dfst6KpehIdP9i5a',
         lessons: [
           { id: 'l7', title: '3-Schema Architecture & Data Independence', duration: '15:00', pdf: 'Three_Schema_Arch.pdf' },
           { id: 'l8', title: 'ER Modeling and Constraints', duration: '45:00', pdf: 'ER_Modeling.pdf' }
@@ -163,20 +163,20 @@ export const initialSubmissions = [
 ];
 
 export const initialAttendance = [
-  { 
-    id: 'att1', 
-    date: '11/03/2026', 
-    courseId: 'c1', 
+  {
+    id: 'att1',
+    date: '11/03/2026',
+    courseId: 'c1',
     records: [
       { studentId: 'student1', status: 'present' },
       { studentId: 'student2', status: 'absent' },
     ],
     updatedAt: '2026-03-11 10:00:00'
   },
-  { 
-    id: 'att2', 
-    date: '11/03/2026', 
-    courseId: 'c2', 
+  {
+    id: 'att2',
+    date: '11/03/2026',
+    courseId: 'c2',
     records: [
       { studentId: 'student3', status: 'present' },
     ],
@@ -210,13 +210,13 @@ export const initialMaterials = [
 ];
 
 export const initialFees = [
-  { 
-    id: 'f1', studentId: 'student1', totalFee: 85000, paidAmount: 60000, dueAmount: 25000, 
+  {
+    id: 'f1', studentId: 'student1', totalFee: 85000, paidAmount: 60000, dueAmount: 25000,
     status: 'partial', semester: 'Semester IV', tuitionFee: 65000, examFee: 5000, libraryFee: 5000, labFee: 10000,
     receiptNo: 'REC89231', paidDate: '10 Feb 2024'
   },
-  { 
-    id: 'f2', studentId: 'student2', totalFee: 85000, paidAmount: 85000, dueAmount: 0, 
+  {
+    id: 'f2', studentId: 'student2', totalFee: 85000, paidAmount: 85000, dueAmount: 0,
     status: 'paid', semester: 'Semester IV', tuitionFee: 65000, examFee: 5000, libraryFee: 5000, labFee: 10000,
     receiptNo: 'REC89232', paidDate: '12 Feb 2024'
   }
@@ -239,46 +239,46 @@ export const initialGradesList = [
   { id: 'gr1', studentId: 'student1', courseId: 'c1', grade: 'A', marks: 85, comments: 'Good work!' }
 ];
 export const initialLibrary = [
-  { 
-    id: 'lb1', title: 'Data Structures & Algorithms in C++', author: 'Robert Lafore', 
+  {
+    id: 'lb1', title: 'Data Structures & Algorithms in C++', author: 'Robert Lafore',
     category: 'Computer Science', copies: 12, available: 8, shelf: '4A',
     issuedTo: [
       { studentId: 'student1', dueDate: '25 Mar 2026', returned: false }
     ]
   },
-  { 
-    id: 'lb2', title: 'Database System Concepts', author: 'Silberschatz', 
+  {
+    id: 'lb2', title: 'Database System Concepts', author: 'Silberschatz',
     category: 'Information Tech', copies: 10, available: 5, shelf: '3B',
     issuedTo: []
   },
-  { 
-    id: 'lb3', title: 'The C Programming Language', author: 'Kernighan & Ritchie', 
+  {
+    id: 'lb3', title: 'The C Programming Language', author: 'Kernighan & Ritchie',
     category: 'Computer Science', copies: 15, available: 2, shelf: '4A',
     issuedTo: [
       { studentId: 'student1', dueDate: '15 Mar 2026', returned: false },
       { studentId: 'student2', dueDate: '18 Mar 2026', returned: false }
     ]
   },
-  { 
-    id: 'lb4', title: 'Computer Networks', author: 'Andrew S. Tanenbaum', 
+  {
+    id: 'lb4', title: 'Computer Networks', author: 'Andrew S. Tanenbaum',
     category: 'Computer Science', copies: 8, available: 0, shelf: '4C',
     issuedTo: [
       { studentId: 'student3', dueDate: '20 Mar 2026', returned: false }
     ]
   },
-  { 
-    id: 'lb5', title: 'Operating Systems - Internals', author: 'William Stallings', 
+  {
+    id: 'lb5', title: 'Operating Systems - Internals', author: 'William Stallings',
     category: 'Computer Science', copies: 6, available: 4, shelf: '4B',
     issuedTo: []
   },
-  { 
-    id: 'lb6', title: 'Design Patterns (E-Book)', author: 'Erich Gamma', 
+  {
+    id: 'lb6', title: 'Design Patterns (E-Book)', author: 'Erich Gamma',
     category: 'Digital Resource', copies: 999, available: 999, shelf: 'Online',
     type: 'pdf', downloadUrl: '#',
     issuedTo: []
   },
-  { 
-    id: 'lb7', title: 'Clean Code (E-Book)', author: 'Robert C. Martin', 
+  {
+    id: 'lb7', title: 'Clean Code (E-Book)', author: 'Robert C. Martin',
     category: 'Digital Resource', copies: 999, available: 999, shelf: 'Online',
     type: 'pdf', downloadUrl: '#',
     issuedTo: []
